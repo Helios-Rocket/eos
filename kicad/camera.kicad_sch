@@ -5371,7 +5371,7 @@
 		)
 		(uuid "5f2f9009-5b0a-4688-8c12-fc1a12dcd397")
 	)
-	(text "To:do:\n- select ferrite bead"
+	(text "To:do:"
 		(exclude_from_sim no)
 		(at 10.16 8.128 0)
 		(effects
@@ -5414,7 +5414,7 @@
 		)
 		(uuid "cd3f500b-a3d6-489f-8774-d5c965ed9c78")
 	)
-	(text "To:do:\n- select ferrite beads on digikey"
+	(text "To:do:"
 		(exclude_from_sim no)
 		(at 145.796 8.636 0)
 		(effects

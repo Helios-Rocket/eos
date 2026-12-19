@@ -5582,6 +5582,12 @@
 		(uuid "b035672b-d0bc-45cd-8a64-a42c90674214")
 	)
 	(junction
+		(at 147.32 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b2833512-0a11-4e06-8f17-8a1251e710bc")
+	)
+	(junction
 		(at 107.95 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6111,7 +6117,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 53.34) (xy 148.59 54.61)
+			(xy 147.32 53.34) (xy 147.32 54.61)
 		)
 		(stroke
 			(width 0)
@@ -6171,7 +6177,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 53.34) (xy 135.89 53.34)
+			(xy 148.59 53.34) (xy 147.32 53.34)
 		)
 		(stroke
 			(width 0)
@@ -7868,6 +7874,16 @@
 			(type default)
 		)
 		(uuid "ccc09048-6bf6-4b5a-b612-53cc81d0e427")
+	)
+	(wire
+		(pts
+			(xy 147.32 53.34) (xy 135.89 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd99922b-0155-41ee-b195-492dbe38cc2e")
 	)
 	(wire
 		(pts
@@ -12078,7 +12094,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 148.59 54.61 0)
+		(at 147.32 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12089,7 +12105,7 @@
 		(fields_autoplaced yes)
 		(uuid "6df4dc6f-09b3-42f8-a9f5-a683d3cbe4be")
 		(property "Reference" "#PWR08"
-			(at 148.59 60.96 0)
+			(at 147.32 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12100,7 +12116,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 148.59 59.69 0)
+			(at 147.32 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12110,7 +12126,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 148.59 54.61 0)
+			(at 147.32 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12121,7 +12137,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 54.61 0)
+			(at 147.32 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12132,7 +12148,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 148.59 54.61 0)
+			(at 147.32 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

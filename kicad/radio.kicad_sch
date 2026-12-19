@@ -2810,7 +2810,7 @@
 		)
 		(uuid "14e63218-d6c1-49a0-9535-5dc94ca2fb5a")
 	)
-	(text "To:do:\n- 4V regulator"
+	(text "To:do:"
 		(exclude_from_sim no)
 		(at 9.906 8.382 0)
 		(effects

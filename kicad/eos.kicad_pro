@@ -704,6 +704,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "warning",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -878,9 +879,6 @@
       "/radio/2.4G_Main": [
         "RF"
       ],
-      "/radio/915M": [
-        "RF"
-      ],
       "/radio/RF+": [
         "RF_DIFF"
       ],
@@ -905,99 +903,6 @@
       "CSI_D1-": [
         "MIPI"
       ],
-      "Net-(C100-Pad1)": [
-        "RF"
-      ],
-      "Net-(C100-Pad2)": [
-        "RF"
-      ],
-      "Net-(C101-Pad1)": [
-        "RF"
-      ],
-      "Net-(C101-Pad2)": [
-        "RF"
-      ],
-      "Net-(C102-Pad1)": [
-        "RF"
-      ],
-      "Net-(C102-Pad2)": [
-        "RF"
-      ],
-      "Net-(C103-Pad1)": [
-        "RF"
-      ],
-      "Net-(C107-Pad1)": [
-        "RF"
-      ],
-      "Net-(C109-Pad1)": [
-        "RF"
-      ],
-      "Net-(C110-Pad1)": [
-        "RF"
-      ],
-      "Net-(C2.2p-Pad1)": [
-        "RF"
-      ],
-      "Net-(C79-Pad1)": [
-        "RF"
-      ],
-      "Net-(C80-Pad1)": [
-        "RF"
-      ],
-      "Net-(C81-Pad1)": [
-        "RF"
-      ],
-      "Net-(C81-Pad2)": [
-        "RF"
-      ],
-      "Net-(C87-Pad1)": [
-        "RF"
-      ],
-      "Net-(C87-Pad2)": [
-        "RF"
-      ],
-      "Net-(C88-Pad2)": [
-        "RF"
-      ],
-      "Net-(C89-Pad1)": [
-        "RF"
-      ],
-      "Net-(C92-Pad1)": [
-        "RF"
-      ],
-      "Net-(C92-Pad2)": [
-        "RF"
-      ],
-      "Net-(C93-Pad1)": [
-        "RF"
-      ],
-      "Net-(C93-Pad2)": [
-        "RF"
-      ],
-      "Net-(C94-Pad1)": [
-        "RF"
-      ],
-      "Net-(C94-Pad2)": [
-        "RF"
-      ],
-      "Net-(C95-Pad1)": [
-        "RF"
-      ],
-      "Net-(C95-Pad2)": [
-        "RF"
-      ],
-      "Net-(C96-Pad1)": [
-        "RF"
-      ],
-      "Net-(C96-Pad2)": [
-        "RF"
-      ],
-      "Net-(C98-Pad2)": [
-        "RF"
-      ],
-      "Net-(J10-In)": [
-        "RF"
-      ],
       "Net-(J11-In)": [
         "RF"
       ],
@@ -1019,149 +924,8 @@
       "Net-(J5-DAT3{slash}CD)": [
         "SDIO"
       ],
-      "Net-(J8-In)": [
-        "RF"
-      ],
-      "Net-(J9-In)": [
-        "RF"
-      ],
-      "Net-(L3-Pad2)": [
-        "RF"
-      ],
-      "Net-(L5-Pad2)": [
-        "RF"
-      ],
-      "Net-(U10-CSI_CLKN)": [
-        "MIPI"
-      ],
-      "Net-(U10-CSI_CLKP)": [
-        "MIPI"
-      ],
-      "Net-(U10-CSI_DATAN0)": [
-        "MIPI"
-      ],
-      "Net-(U10-CSI_DATAN1)": [
-        "MIPI"
-      ],
-      "Net-(U10-CSI_DATAP0)": [
-        "MIPI"
-      ],
-      "Net-(U10-CSI_DATAP1)": [
-        "MIPI"
-      ],
-      "Net-(U12-RFI_HF)": [
-        "RF"
-      ],
-      "Net-(U12-RFI_LF)": [
-        "RF"
-      ],
-      "Net-(U12-RFO_HF)": [
-        "RF"
-      ],
-      "Net-(U13-ANT)": [
-        "RF"
-      ],
-      "Net-(U13-LNAIN)": [
-        "RF"
-      ],
-      "Net-(U13-RX)": [
-        "RF"
-      ],
-      "Net-(U13-SWRX)": [
-        "RF"
-      ],
-      "Net-(U13-TX)": [
-        "RF"
-      ],
-      "Net-(U15-2.4G_RF)": [
-        "RF"
-      ],
-      "Net-(U15-RFI_HF)": [
-        "RF"
-      ],
-      "Net-(U15-RFI_LF)": [
-        "RF"
-      ],
-      "Net-(U15-RFO_HF)": [
-        "RF"
-      ],
-      "Net-(U16-ANT)": [
-        "RF"
-      ],
-      "Net-(U16-LNAIN)": [
-        "RF"
-      ],
-      "Net-(U16-RX)": [
-        "RF"
-      ],
-      "Net-(U16-SWRX)": [
-        "RF"
-      ],
-      "Net-(U16-TRN)": [
-        "RF_DIFF"
-      ],
-      "Net-(U16-TRP)": [
-        "RF_DIFF"
-      ],
-      "Net-(U16-TX)": [
-        "RF"
-      ],
       "Net-(U18-2.4G_RF)": [
         "RF"
-      ],
-      "Net-(U4-CSI_CLKN)": [
-        "MIPI"
-      ],
-      "Net-(U4-CSI_CLKP)": [
-        "MIPI"
-      ],
-      "Net-(U4-CSI_DATAN0)": [
-        "MIPI"
-      ],
-      "Net-(U4-CSI_DATAN1)": [
-        "MIPI"
-      ],
-      "Net-(U4-CSI_DATAP0)": [
-        "MIPI"
-      ],
-      "Net-(U4-CSI_DATAP1)": [
-        "MIPI"
-      ],
-      "Net-(U6-CSI_CLKN)": [
-        "MIPI"
-      ],
-      "Net-(U6-CSI_CLKP)": [
-        "MIPI"
-      ],
-      "Net-(U6-CSI_DATAN0)": [
-        "MIPI"
-      ],
-      "Net-(U6-CSI_DATAN1)": [
-        "MIPI"
-      ],
-      "Net-(U6-CSI_DATAP0)": [
-        "MIPI"
-      ],
-      "Net-(U6-CSI_DATAP1)": [
-        "MIPI"
-      ],
-      "Net-(U9-SCLK)": [
-        "SDIO"
-      ],
-      "Net-(U9-SI{slash}IO0)": [
-        "SDIO"
-      ],
-      "Net-(U9-SO{slash}IO1)": [
-        "SDIO"
-      ],
-      "Net-(U9-~{CS})": [
-        "SDIO"
-      ],
-      "Net-(U9-~{HOLD}{slash}~{RESET}{slash}IO3)": [
-        "SDIO"
-      ],
-      "Net-(U9-~{WP}{slash}IO2)": [
-        "SDIO"
       ],
       "USB_DEBUG+": [
         "USB"
@@ -1174,12 +938,6 @@
       ],
       "USB_HS-": [
         "USB"
-      ],
-      "unconnected-(J10-In-Pad1)": [
-        "RF"
-      ],
-      "unconnected-(J9-In-Pad1)": [
-        "RF"
       ]
     },
     "netclass_patterns": []
@@ -1192,7 +950,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "eos.step",
       "svg": "",
       "vrml": ""
     },
@@ -1348,7 +1106,7 @@
         "uuid": "53d89668-08da-4267-ba80-011a431fd9cb"
       }
     ],
-    "used_designators": "L1-19,FB1-6,JP1-2,R1-83,C2.2p1,SW1,#FLG1-8,H1-4,C1-112,J1-13,D1-2,U1-18,Q1-3,Y1-4,#PWR1-171",
+    "used_designators": "#FLG1-8,#PWR1-171,C1-112,C2.2p1,D1-2,FB1-6,H1-4,J1-13,JP1-2,L1-19,Q1-3,R1-83,SW1,U1-18,Y1-4",
     "variants": []
   },
   "sheets": [
